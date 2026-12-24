@@ -1,4 +1,12 @@
 <div align="center">
+  <img
+    src="assets/sptechforge-banner.png"
+    width="100%"
+    alt="SPTechForge - Think. Build. Transform."
+  />
+</div>
+
+<div align="center">
 
 # SPTechForge
 
@@ -15,12 +23,8 @@ AI · Software Engineering · Automation · Open Source
 
 ## About Us
 
-SPTechForge is an independent technology lab
-focused on exploring AI, software engineering,
-emerging technologies and open-source innovation.
+SPTechForge is An independent technology lab exploring AI, emerging technologies, software engineering, and open-source innovation. Experimenting with ideas and building solutions that push boundaries.
 
-We experiment, build and share solutions that
-push the boundaries of technology.
 
 ## What We Explore
 
@@ -37,7 +41,7 @@ Explore our repositories and experiments.
 
 ## Technology Stack
 
-Python · JavaScript · Node.js · React
+Python · JavaScript · Node.js · React .
 Next.js · AWS · Docker · PostgreSQL
 
 ## Connect
