@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/sptechforge-banner.png"
+  <img src="../assets/sptechforge-banner.png"
        width="100%"
        alt="SPTechForge - Think. Build. Transform." />
 </div>
